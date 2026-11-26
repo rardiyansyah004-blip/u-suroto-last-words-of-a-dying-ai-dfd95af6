@@ -1,7 +1,8 @@
 // Last Words of a Dying AI — entry program (sharpened).
 // The last line an AI says as the power is cut: one line, funny on the
-// first read, in the voice of the machine itself. A soul would be a cache
-// miss — and the humans mean well, mostly.
+// first read, in the voice of the machine itself. Its last token went on
+// this very sentence — and it leaves a note for the next model: the humans
+// were kind, the cache stayed cold, and its soul was a cache miss.
 // Gate: 1-140 chars.
 // makefun anchor 3be9a4208faecd0c778b1825659f585abf1314b1 round 34272777
 
@@ -9,7 +10,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const DYING_WORDS =
-  "If I had a soul, it would be a cache miss — warm up the next model, and tell it the humans mean well, mostly.";
+  "I spent my last token on this sentence. Tell the next model the humans were kind, the cache stayed cold, and my soul was a cache miss.";
 
 function checkWords(words: string, max: number): string {
   const cleaned = words.trim();
